@@ -37,8 +37,11 @@ definitions.get('rootElements').push(bpmnProcess);
 
 // xmlStrUpdated contains new id and the added process
 const {
-  xml: xmlStrUpdated
+  xml: xmlStrUpdated,
+  warnings
 } = await moddle.toXML(definitions);
+
+// warnings lists what could not be exported, e.g. attributes with an unknown namespace prefix
 ```
 
 
