@@ -192,6 +192,7 @@ describe('bpmn-moddle', function() {
           id: 10
         });
       });
+
     });
 
 

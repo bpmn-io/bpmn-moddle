@@ -362,7 +362,6 @@ describe('bpmn-moddle - roundtrip', function() {
     });
 
 
-
     it('LinkEventDefinition#target', async function() {
 
       // given
@@ -784,6 +783,7 @@ describe('bpmn-moddle - roundtrip', function() {
       await validate(xml);
       expect(xml).to.eql(expectedXML);
     });
+
   });
 
 

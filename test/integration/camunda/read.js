@@ -189,6 +189,7 @@ describe('bpmn-moddle - integration', function() {
           // then
           expect(rootElement).to.jsonEqual(expected);
         });
+
       });
 
     });

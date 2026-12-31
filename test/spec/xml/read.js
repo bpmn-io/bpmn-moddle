@@ -785,6 +785,7 @@ describe('bpmn-moddle - read', function() {
       // then
       expect(references).to.jsonEqual([ reference1, reference2 ]);
     });
+
   });
 
 
