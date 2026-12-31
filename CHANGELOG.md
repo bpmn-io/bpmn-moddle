@@ -6,6 +6,10 @@ All notable changes to [bpmn-moddle](https://github.com/bpmn-io/bpmn-moddle) are
 
 ___Note:__ Yet to be released changes appear here._
 
+## 10.5.0
+
+* `DEPS`: update to `moddle-xml@13.2.0`
+
 ## 10.4.0
 
 * `FEAT`: return `warnings` from `toXML` ([bpmn-io/moddle-xml#83](https://github.com/bpmn-io/moddle-xml/issues/83))
