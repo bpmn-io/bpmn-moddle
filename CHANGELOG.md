@@ -6,6 +6,12 @@ All notable changes to [bpmn-moddle](https://github.com/bpmn-io/bpmn-moddle) are
 
 ___Note:__ Yet to be released changes appear here._
 
+## 10.6.0
+
+* `FIX`: preserve custom extension elements in various cases
+* `FIX`: improve write performance on many attributes
+* `DEPS`: update to `moddle-xml@13.3.0`
+
 ## 10.5.0
 
 * `DEPS`: update to `moddle-xml@13.2.0`
